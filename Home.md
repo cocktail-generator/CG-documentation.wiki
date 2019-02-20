@@ -1,1 +1,1 @@
-Welcome to the CG-documentation wiki!
+![](https://i.ibb.co/VM3TLsV/h-Ly-Ap-L9h-Fi-E.jpg)
